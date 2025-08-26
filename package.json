@@ -1,0 +1,27 @@
+{
+  "name": "boris-ass",
+  "version": "1.0.0",
+  "description": "Path following solution for 2D character maps",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:run": "jest",
+    "start": "node dist/cli.js"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "ts-node": "^10.9.2"
+  }
+}
